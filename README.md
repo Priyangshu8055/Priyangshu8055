@@ -1,16 +1,20 @@
-## Hi there 👋
-
-<!--
-**Priyangshu8055/Priyangshu8055** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Engineering Ideas Into Reality
+### Priyangshu Saha | Aspiring Robotics Engineer
+## Programming Languages 
+- C++
+- Python
+## Technologies & Tools
+- Ardunio
+- Embedded Systems
+- Sensor & Microcontrollers
+- ROS 2 ( Currently Learning)
+## Areas of interest
+- Humanoid Robotics
+- Robotics & Automation
+- AI
+- Embedded System
+## Current Focus
+- Improving programming skills
+- Exploring ROS 2 and robotic system
+## CONNECT with ME
+- munmunsahapuchu@gmail.com
