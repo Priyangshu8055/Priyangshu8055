@@ -4,9 +4,9 @@
 - C++
 - Python
 ## Technologies & Tools
-- Ardunio
+- Arduino
 - Embedded Systems
-- Sensor & Microcontrollers
+- Sensors & Microcontrollers
 - ROS 2 ( Currently Learning)
 ## Areas of interest
 - Humanoid Robotics
@@ -15,6 +15,6 @@
 - Embedded System
 ## Current Focus
 - Improving programming skills
-- Exploring ROS 2 and robotic system
+- Exploring ROS 2 and robotic systems
 ## CONNECT with ME
 - munmunsahapuchu@gmail.com
